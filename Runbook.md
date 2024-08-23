@@ -1,7 +1,8 @@
 # Info
 This runbook will help you to get started with the project.
 
-At first, make sure you have git & Docker Engine installed.
+# Prerequisites
+Make sure you have Git & Docker Engine installed.
 
 # Steps
 
