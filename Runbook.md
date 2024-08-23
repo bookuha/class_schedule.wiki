@@ -10,3 +10,6 @@ Make sure you have Git & Docker Engine installed.
 2. cd into the cloned repository
 3. Configure environment variables in env folder or leave it as it is.
 4. Run ```docker compose up```
+
+At this moment, the database is empty as well as its schema.
+To get it ready-to-go you need to run restore_backup script from shell: ```docker exec -it <container_name> /bin/sh -c "restore_backup"```
