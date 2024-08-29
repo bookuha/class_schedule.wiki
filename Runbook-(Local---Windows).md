@@ -6,6 +6,7 @@
 - MongoDB Community server (https://www.mongodb.com/try/download/community)
 - Redis (Docker or WSL2 Required)
 - Git & Git Bash
+- Nginx
 
 # Steps
 1. Clone the project from Github with git clone https://github.com/bookuha/class_schedule
